@@ -2,6 +2,8 @@ import type { MetadataRoute } from 'next'
 import { UPCOMING_LAUNCHES } from '@/data/upcomingLaunches'
 import { LANGS, MODULES, REF_DOCS } from '@/data/ragCourse'
 
+export const dynamic = 'force-static'
+
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://slothlabs.org'
 const COURSE_UPDATED = new Date('2026-09-05')
 
