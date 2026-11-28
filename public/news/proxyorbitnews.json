@@ -2,14 +2,14 @@
   "version": 1,
   "items": [
     {
-      "id": "po-launch-tbd-2026",
+      "id": "po-launch-feb-8",
       "type": "announcement",
       "priority": 8,
-      "publishedAt": "2026-05-27T00:00:00Z",
-      "badge": "TBD",
-      "badgeTone": "neutral",
-      "title": "ProxyOrbit — public launch later in 2026",
-      "body": "ProxyOrbit doesn't have a public launch date yet — the MITM cert chain and Zscaler workaround flow need another QA pass before going public.\n\n- Capture HTTP/HTTPS from any Mac app\n- Filter by method, status, host, path\n- Real-time request log with body inspection\n- Native Rust + Hyper + Tokio — under 30 MB at idle\n\nNo subscription, no $50 license. MIT. Sign up to get notified the moment a date is locked.",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "badge": "NEW",
+      "badgeTone": "primary",
+      "title": "ProxyOrbit launches Monday February 8, 2027",
+      "body": "ProxyOrbit goes public on **Monday February 8, 2027** — slot six on the every-other-Monday train, after klight.\n\n- Capture HTTP/HTTPS from any Mac app\n- Filter by method, status, host, path\n- Real-time request log with body inspection\n- Native Rust + Hyper + Tokio — under 30 MB at idle\n\nNo subscription, no $50 license. MIT.",
       "action": { "label": "Subscribe for updates", "url": "https://slothlabs.org/proxyorbit" },
       "targetApps": ["proxyorbit"]
     }

@@ -5,13 +5,12 @@ import { usePathname } from 'next/navigation'
 
 const PRODUCTS = [
   { icon: '🧜', name: 'Mermaid Preview', href: '/mermaid-preview', badge: 'Released', accent: '#FF3670' },
-  { icon: '☁️', name: 'CloudOrbit',      href: '/cloudorbit',      badge: 'Oct 31',   accent: '#00D4FF' },
-  { icon: '⚡', name: 'WattsOrbit',      href: '/wattsorbit',      badge: 'Oct 31',    accent: '#F59E0B' },
-  { icon: '🗄️', name: 'DataOrbit',       href: '/dataorbit',       badge: 'Oct 31',    accent: '#8B5CF6' },
-  { icon: '🚀', name: 'klight',          href: '/klight',          badge: 'Dec 15',    accent: '#B4FF3C' },
-  { icon: '🔍', name: 'ProxyOrbit',      href: '/proxyorbit',      badge: 'Nov 15',    accent: '#94A3B8' },
-  { icon: '🔐', name: 'BastionOrbit',    href: '/bastionorbit',    badge: 'Nov 30',   accent: '#10B981' },
-  { icon: '🛰️', name: 'runtime-orbit',   href: '/runtime-orbit',   badge: 'New',      accent: '#4F8CFF' },
+  { icon: '☁️', name: 'CloudOrbit',      href: '/cloudorbit',      badge: 'Nov 30', accent: '#00D4FF' },
+  { icon: '⚡', name: 'WattsOrbit',      href: '/wattsorbit',      badge: 'Dec 14', accent: '#F59E0B' },
+  { icon: '🗄️', name: 'DataOrbit',       href: '/dataorbit',       badge: 'Dec 28', accent: '#8B5CF6' },
+  { icon: '🚀', name: 'klight',          href: '/klight',          badge: 'Jan 25', accent: '#B4FF3C' },
+  { icon: '🔍', name: 'ProxyOrbit',      href: '/proxyorbit',      badge: 'Feb 8',  accent: '#94A3B8' },
+  { icon: '🔐', name: 'BastionOrbit',    href: '/bastionorbit',    badge: 'Feb 22', accent: '#10B981' },
 ]
 
 export default function Navbar() {
@@ -125,15 +124,6 @@ export default function Navbar() {
           </div>
 
           <Link
-            href="/rag-course"
-            className={`text-base font-medium transition-colors ${
-              pathname.startsWith('/rag-course') ? 'text-white' : 'text-[#8BA3C7] hover:text-white'
-            }`}
-          >
-            RAG Course
-          </Link>
-
-          <Link
             href="/pricing"
             className="text-base font-medium text-[#8BA3C7] hover:text-white transition-colors"
           >
@@ -222,14 +212,6 @@ export default function Navbar() {
               </Link>
             </div>
           )}
-
-          <Link
-            href="/rag-course"
-            className="text-base font-medium text-[#8BA3C7] hover:text-white transition-colors py-2"
-            onClick={() => setMobile(false)}
-          >
-            RAG Course
-          </Link>
 
           <Link
             href="/pricing"

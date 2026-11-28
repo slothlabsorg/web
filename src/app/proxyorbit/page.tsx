@@ -27,7 +27,7 @@ const BG_BASE    = '#070a0f'
 const BG_CARD    = '#0c1018'
 const BORDER     = '#1e2535'
 
-const PROXYORBIT_LAUNCH = new Date('2026-11-15T12:00:00Z')
+const PROXYORBIT_LAUNCH = new Date('2027-02-08T12:00:00Z')
 const isLaunched = new Date() >= PROXYORBIT_LAUNCH
 const hasRelease = allReleases.proxyorbit.releases.length > 0
 const showDownload = hasRelease && isLaunched
@@ -108,7 +108,6 @@ function Hero() {
                 app={APPS.proxyorbit}
                 subscribeUrl="/proxyorbit"
                 buttonLabel="Download ProxyOrbit"
-                launchingSoon={!showDownload}
                 className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-bold text-sm hover:brightness-110 transition-all hover:-translate-y-0.5"
                 style={{ background: ACCENT_HI, color: BG_BASE }}
               />
@@ -122,7 +121,7 @@ function Hero() {
             </div>
 
             <div className="fade-up" style={{ animationDelay: '0.35s' }}>
-              <LaunchBanner variant="subtle" tbd accent={ACCENT_HI} />
+              <LaunchBanner variant="subtle" launchDate={PROXYORBIT_LAUNCH} accent={ACCENT_HI} />
             </div>
           </div>
 
@@ -364,10 +363,10 @@ function CTA() {
           <p className="text-lg mt-2" style={{ color: '#64748B' }}>
             {showDownload
               ? 'ProxyOrbit is live. Free, native, forever.'
-              : 'ProxyOrbit launches Sunday, November 15, 2026. Subscribe to hear when it drops.'}
+              : 'ProxyOrbit launches Monday, February 8, 2027. Subscribe to hear when it drops.'}
           </p>
           <div className="mt-3 flex justify-center">
-            <LaunchBanner variant="subtle" tbd accent={ACCENT_HI} />
+            <LaunchBanner variant="subtle" launchDate={PROXYORBIT_LAUNCH} accent={ACCENT_HI} />
           </div>
         </ScrollReveal>
         <ScrollReveal delay={80}>
@@ -376,7 +375,6 @@ function CTA() {
               app={APPS.proxyorbit}
               subscribeUrl="/proxyorbit"
               buttonLabel="Download ProxyOrbit"
-              launchingSoon={!showDownload}
               className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-bold text-sm hover:brightness-110 transition-all hover:-translate-y-0.5"
               style={{ background: ACCENT_HI, color: BG_BASE }}
             />

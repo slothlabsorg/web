@@ -25,7 +25,7 @@ const BG_BASE    = '#030d09'
 const BG_CARD    = '#060f0b'
 const BORDER     = '#0d2b1e'
 
-const BASTIONORBIT_LAUNCH = new Date('2026-11-30T12:00:00Z')
+const BASTIONORBIT_LAUNCH = new Date('2027-02-22T12:00:00Z')
 const isLaunched = new Date() >= BASTIONORBIT_LAUNCH
 const hasRelease = allReleases.bastionorbit.releases.length > 0
 const showDownload = hasRelease && isLaunched
@@ -106,7 +106,6 @@ function Hero() {
                 app={APPS.bastionorbit}
                 subscribeUrl="/bastionorbit"
                 buttonLabel="Download BastionOrbit"
-                launchingSoon={!showDownload}
                 className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-bold text-sm hover:brightness-110 transition-all hover:-translate-y-0.5"
                 style={{ background: ACCENT, color: BG_BASE }}
               />
@@ -120,7 +119,7 @@ function Hero() {
             </div>
 
             <div className="fade-up" style={{ animationDelay: '0.35s' }}>
-              <LaunchBanner variant="subtle" tbd accent={ACCENT} />
+              <LaunchBanner variant="subtle" launchDate={BASTIONORBIT_LAUNCH} accent={ACCENT} />
             </div>
           </div>
 
@@ -239,8 +238,8 @@ function Screenshots() {
         <div className="grid md:grid-cols-2 gap-5">
           {SCREENSHOTS.map((s, i) => (
             <ScrollReveal key={s.label} delay={i * 80}>
-              <div className="rounded-2xl overflow-hidden" style={{ boxShadow: '0 0 40px rgba(0,0,0,0.5), 0 0 0 1px rgba(13,43,30,0.3)' }}>
-                <div className="aspect-video bg-cover bg-top" style={{ backgroundImage: `url(${s.src})`, maskImage: 'linear-gradient(to bottom, black 65%, transparent 100%)' }} />
+              <div className="rounded-2xl overflow-hidden border" style={{ borderColor: BORDER }}>
+                <div className="aspect-video bg-cover bg-top" style={{ backgroundImage: `url(${s.src})` }} />
                 <div className="px-4 py-3" style={{ background: BG_CARD }}>
                   <p className="text-sm font-medium" style={{ color: ACCENT }}>{s.label}</p>
                 </div>
@@ -326,10 +325,10 @@ function CTA() {
           <p className="text-lg mt-2" style={{ color: '#4a8a6a' }}>
             {showDownload
               ? 'BastionOrbit is live. Free. Native Rust binary.'
-              : 'BastionOrbit launches Monday, November 30, 2026. Subscribe to hear when it drops.'}
+              : 'BastionOrbit launches Monday, February 22, 2027. Subscribe to hear when it drops.'}
           </p>
           <div className="mt-3 flex justify-center">
-            <LaunchBanner variant="subtle" tbd accent={ACCENT} />
+            <LaunchBanner variant="subtle" launchDate={BASTIONORBIT_LAUNCH} accent={ACCENT} />
           </div>
         </ScrollReveal>
         <ScrollReveal delay={80}>
@@ -338,7 +337,6 @@ function CTA() {
               app={APPS.bastionorbit}
               subscribeUrl="/bastionorbit"
               buttonLabel="Download BastionOrbit"
-              launchingSoon={!showDownload}
               className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-bold text-sm hover:brightness-110 transition-all hover:-translate-y-0.5"
               style={{ background: ACCENT, color: BG_BASE }}
             />

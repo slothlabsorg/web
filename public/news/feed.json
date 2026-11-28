@@ -1,19 +1,35 @@
 {
   "version": 1,
-  "generatedAt": "2026-10-27T18:19:32.407Z",
+  "generatedAt": "2026-11-28T07:03:10.436Z",
   "items": [
     {
-      "id": "co-v1-launch-oct-31",
+      "id": "wo-public-launch-dec-14",
       "type": "announcement",
       "priority": 10,
-      "publishedAt": "2026-10-27T00:00:00Z",
+      "publishedAt": "2026-11-28T00:00:00Z",
       "badge": "LAUNCH",
       "badgeTone": "primary",
-      "title": "CloudOrbit launches Saturday October 31, 2026",
-      "body": "CloudOrbit is now available — the AWS session manager you wish Leapp was.\n\n## What's included\n\n- **AWS SSO** — switch accounts without touching a config file\n- **Auto-kubeconfig** — EKS clusters detected and written automatically\n- **Session persistence** — active sessions survive app restarts\n- **Region selector** — pick any AWS region per profile\n- **IAM / Chained / Federated** — all auth methods supported\n- **Cloudflare & corporate proxy** compatible\n\nFree. Native Rust. No Electron.",
-      "collapsed": false,
+      "title": "WattsOrbit ships publicly Monday December 14, 2026",
+      "body": "WattsOrbit goes public on **Monday December 14** — two weeks after CloudOrbit, on our every-other-Monday release train.\n\n- Real-time watts in / watts out\n- Per-USB-device wattage breakdown\n- Battery cycles, temperature, and capacity\n- Smart notifications (weak charger, low battery, 80% charge limit)\n\nFree and open source. MIT.",
       "action": {
-        "label": "Download CloudOrbit",
+        "label": "Subscribe for updates",
+        "url": "https://slothlabs.org/wattsorbit"
+      },
+      "targetApps": [
+        "wattsorbit"
+      ]
+    },
+    {
+      "id": "co-launch-nov-30",
+      "type": "announcement",
+      "priority": 9,
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "badge": "NEW",
+      "badgeTone": "primary",
+      "title": "CloudOrbit launches Monday November 30, 2026",
+      "body": "The first stable build of CloudOrbit drops on **Monday November 30** — kickoff for our **every-other-Monday** Orbit rollout, starting the coming Monday.\n\n- AWS SSO session manager, no terminal needed\n- Auto-updates kubeconfig as you switch profiles\n- Detects EKS clusters from your active session\n- Works behind Cloudflare and corporate proxies\n\nFree, native Rust binary. Sign up to get notified the moment it ships.",
+      "action": {
+        "label": "Subscribe for updates",
         "url": "https://slothlabs.org/cloudorbit"
       },
       "targetApps": [
@@ -21,17 +37,16 @@
       ]
     },
     {
-      "id": "do-v1-launch-oct-31",
+      "id": "do-launch-dec-28",
       "type": "announcement",
-      "priority": 10,
-      "publishedAt": "2026-10-27T00:00:00Z",
-      "badge": "LAUNCH",
+      "priority": 9,
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "badge": "NEW",
       "badgeTone": "primary",
-      "title": "DataOrbit launches Saturday October 31, 2026",
-      "body": "DataOrbit is the DynamoDB GUI the AWS console never was.\n\n## What's included\n\n- **Browse** — grid + JSON views, row detail panel, schema inspector\n- **Explore** — query builder with GSI support, filter expressions, cost warnings\n- **Live Streams** — real-time DynamoDB Streams event viewer\n- **Cross-table joins** — inner, left, left-anti, right, right-anti\n- **Query history** — full history with search\n- **CouchDB** support\n- **No Electron, no JVM** — pure Rust + Tauri\n\nFree forever. MIT licensed.",
-      "collapsed": false,
+      "title": "DataOrbit launches Monday December 28, 2026",
+      "body": "The native DynamoDB GUI for macOS now ships **Monday December 28** — third slot on the every-other-Monday Orbit rollout.\n\n- Live DynamoDB Streams\n- Cross-table joins (inner / left / left-anti / right / right-anti)\n- Full query history\n- No Electron, no JVM warm-up — pure Rust + Tauri\n\nFree forever. MIT licensed.",
       "action": {
-        "label": "Download DataOrbit",
+        "label": "Subscribe for updates",
         "url": "https://slothlabs.org/dataorbit"
       },
       "targetApps": [
@@ -57,50 +72,14 @@
       ]
     },
     {
-      "id": "slothlabs-dual-launch-oct-31",
+      "id": "bo-launch-feb-22",
       "type": "announcement",
       "priority": 8,
-      "publishedAt": "2026-10-27T00:00:00Z",
-      "badge": "LAUNCH",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "badge": "NEW",
       "badgeTone": "primary",
-      "title": "CloudOrbit + DataOrbit launch Saturday October 31",
-      "body": "Two apps, one day. **CloudOrbit** (AWS session manager) and **DataOrbit** (DynamoDB GUI) both go live on **Saturday October 31, 2026**.\n\n- CloudOrbit: AWS SSO, EKS, kubeconfig auto-update, works behind Cloudflare\n- DataOrbit: live streams, cross-table joins, query builder with GSI support\n\nBoth are free, native Rust, open source.",
-      "collapsed": false,
-      "action": {
-        "label": "See all apps",
-        "url": "https://slothlabs.org"
-      },
-      "targetApps": [
-        "all"
-      ]
-    },
-    {
-      "id": "wo-v130-release",
-      "type": "changelog",
-      "priority": 8,
-      "publishedAt": "2026-06-02T00:00:00Z",
-      "badge": "UPDATE",
-      "badgeTone": "primary",
-      "title": "WattsOrbit v1.3.0",
-      "body": "## What's new\n\n- **NewsBell** in the tray popup — unread dot and release notes dropdown\n- **News screen** in the Dashboard with markdown rendering and pull-to-refresh\n- **UpdaterModal** — changelog, download progress, in-app install\n- **Homebrew Cask** auto-updates on every release",
-      "collapsed": false,
-      "action": {
-        "label": "Full changelog",
-        "url": "https://github.com/slothlabsorg/wattsorbit/releases"
-      },
-      "targetApps": [
-        "wattsorbit"
-      ]
-    },
-    {
-      "id": "bo-launch-tbd-2026",
-      "type": "announcement",
-      "priority": 8,
-      "publishedAt": "2026-05-27T00:00:00Z",
-      "badge": "TBD",
-      "badgeTone": "neutral",
-      "title": "BastionOrbit — public launch later in 2026",
-      "body": "BastionOrbit has been moved off its July 3 slot. The auto-expiry TTL flow and multi-bastion connectivity probe need more soak time before going public.\n\n- One-click port forwarding through bastion hosts\n- Auto-expiry TTL — never leave a tunnel open overnight\n- Multi-bastion management with connectivity probing\n- Pairs with DataOrbit for tunneled DB connections\n\nReal `ssh -N -L` processes — no protocol reimplementation. Free forever. Sign up for the launch date drop.",
+      "title": "BastionOrbit launches Monday February 22, 2027",
+      "body": "BastionOrbit ships on **Monday February 22, 2027** — the seventh slot on the every-other-Monday Orbit calendar.\n\n- One-click port forwarding through bastion hosts\n- Auto-expiry TTL — never leave a tunnel open overnight\n- Multi-bastion management with connectivity probing\n- Pairs with DataOrbit for tunneled DB connections\n\nReal `ssh -N -L` processes — no protocol reimplementation. Free forever.",
       "action": {
         "label": "Subscribe for updates",
         "url": "https://slothlabs.org/bastionorbit"
@@ -110,14 +89,31 @@
       ]
     },
     {
-      "id": "kl-launch-tbd-2026",
+      "id": "dro-launch-jan-11",
       "type": "announcement",
       "priority": 8,
-      "publishedAt": "2026-05-27T00:00:00Z",
-      "badge": "TBD",
-      "badgeTone": "neutral",
-      "title": "klight — public launch later in 2026",
-      "body": "klight has been moved off the May 29 slot. The three-world rollout (Solo dev, Startup team, Remote cluster) needs more soak time before going public — we'd rather ship it right than ship it on a deadline.\n\n- Full-stack Kubernetes envs in two commands\n- Postgres, Kafka, Redis spin up in the right order\n- Each developer gets their own namespace\n- Local minikube, team sync, or remote EKS / GKE / AKS — same CLI\n\nOpen source under MIT. Sign up to get notified the moment a launch date is locked.",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "badge": "NEW",
+      "badgeTone": "primary",
+      "title": "DropOrbit launches Monday January 11, 2027",
+      "body": "DropOrbit goes public on **Monday January 11, 2027** — cross-platform, local-first file sharing as the fourth every-other-Monday release.\n\n- AirDrop-like speed without the Apple-only lock-in\n- macOS, Windows, Linux, iOS, and Android\n- E2E encrypted on your LAN — no cloud relay\n- No accounts, no upload caps\n\nSign up at slothlabs.org/next/droporbit to hear when downloads open.",
+      "action": {
+        "label": "Subscribe for updates",
+        "url": "https://slothlabs.org/next/droporbit"
+      },
+      "targetApps": [
+        "droporbit"
+      ]
+    },
+    {
+      "id": "kl-launch-jan-25",
+      "type": "announcement",
+      "priority": 8,
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "badge": "NEW",
+      "badgeTone": "primary",
+      "title": "klight launches Monday January 25, 2027",
+      "body": "klight is locked for **Monday January 25, 2027** — fifth on the every-other-Monday Orbit schedule.\n\n- Full-stack Kubernetes envs in two commands\n- Postgres, Kafka, Redis spin up in the right order\n- Each developer gets their own namespace\n- Local minikube, team sync, or remote EKS / GKE / AKS — same CLI\n\nOpen source under MIT. Sign up to get notified when we open the download.",
       "action": {
         "label": "Subscribe for updates",
         "url": "https://slothlabs.org/klight"
@@ -127,14 +123,14 @@
       ]
     },
     {
-      "id": "po-launch-tbd-2026",
+      "id": "po-launch-feb-8",
       "type": "announcement",
       "priority": 8,
-      "publishedAt": "2026-05-27T00:00:00Z",
-      "badge": "TBD",
-      "badgeTone": "neutral",
-      "title": "ProxyOrbit — public launch later in 2026",
-      "body": "ProxyOrbit doesn't have a public launch date yet — the MITM cert chain and Zscaler workaround flow need another QA pass before going public.\n\n- Capture HTTP/HTTPS from any Mac app\n- Filter by method, status, host, path\n- Real-time request log with body inspection\n- Native Rust + Hyper + Tokio — under 30 MB at idle\n\nNo subscription, no $50 license. MIT. Sign up to get notified the moment a date is locked.",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "badge": "NEW",
+      "badgeTone": "primary",
+      "title": "ProxyOrbit launches Monday February 8, 2027",
+      "body": "ProxyOrbit goes public on **Monday February 8, 2027** — slot six on the every-other-Monday train, after klight.\n\n- Capture HTTP/HTTPS from any Mac app\n- Filter by method, status, host, path\n- Real-time request log with body inspection\n- Native Rust + Hyper + Tokio — under 30 MB at idle\n\nNo subscription, no $50 license. MIT.",
       "action": {
         "label": "Subscribe for updates",
         "url": "https://slothlabs.org/proxyorbit"
@@ -144,27 +140,50 @@
       ]
     },
     {
-      "id": "co-tip-multi-account",
-      "type": "tip",
-      "priority": 5,
-      "publishedAt": "2026-07-26T00:00:00Z",
-      "badge": "TIP",
-      "badgeTone": "success",
-      "title": "Switch between AWS accounts in seconds",
-      "body": "Running multiple AWS accounts? CloudOrbit cycles through all active sessions in the sidebar every 5 seconds — click any indicator to jump directly to that session.\n\nUse the region selector per profile to avoid switching regions manually in the terminal.",
+      "id": "wo-v110-release",
+      "type": "changelog",
+      "priority": 7,
+      "publishedAt": "2026-05-20T00:00:00Z",
+      "badge": "UPDATE",
+      "badgeTone": "primary",
+      "title": "WattsOrbit v1.1.0",
+      "body": "## What's new\n\n- **NewsBell in the tray popup** — unread dot and release-notes dropdown\n- **News screen** in the Dashboard with markdown rendering and pull-to-refresh\n- **UpdaterModal** replaces the old banner — changelog, download progress, in-app install\n- **Homebrew Cask** auto-updates on every release publish",
+      "collapsed": false,
+      "action": {
+        "label": "Full changelog",
+        "url": "https://github.com/slothlabsorg/wattsorbit/releases/tag/v1.1.0"
+      },
       "targetApps": [
-        "cloudorbit"
+        "wattsorbit"
       ]
     },
     {
-      "id": "do-tip-gsi-queries",
+      "id": "slothlabs-roadmap-nov-2026",
+      "type": "news",
+      "priority": 6,
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "badge": "NEW",
+      "badgeTone": "neutral",
+      "title": "Orbit launches — every other Monday",
+      "body": "**Mermaid Preview** is live. The Orbit apps ship on an **every-other-Monday** cadence starting **Monday November 30, 2026**:\n\n**CloudOrbit** Nov 30 → **WattsOrbit** Dec 14 → **DataOrbit** Dec 28 → **DropOrbit** Jan 11 → **klight** Jan 25 → **ProxyOrbit** Feb 8 → **BastionOrbit** Feb 22.\n\nAll free, all native, all open source.",
+      "collapsed": false,
+      "action": {
+        "label": "See the roadmap",
+        "url": "https://slothlabs.org/#roadmap"
+      },
+      "targetApps": [
+        "all"
+      ]
+    },
+    {
+      "id": "do-tip-query-optimization",
       "type": "tip",
-      "priority": 5,
-      "publishedAt": "2026-07-26T00:00:00Z",
+      "priority": 6,
+      "publishedAt": "2026-05-14T00:00:00Z",
       "badge": "TIP",
       "badgeTone": "success",
-      "title": "Speed up queries — always use a GSI",
-      "body": "Scanning large DynamoDB tables is slow and expensive. In DataOrbit's Explore tab, open the **Index** dropdown to pick a GSI — filter fields update automatically to match the index keys.\n\nAlways prefer a GSI query over a Scan when you know the access pattern.",
+      "title": "Speed up DynamoDB queries with GSIs",
+      "body": "Scanning large DynamoDB tables is slow and expensive. Use **Global Secondary Indexes** to turn full-table scans into targeted key lookups.\n\nIn DataOrbit's query builder, open the **Index** dropdown to pick a GSI — the filter fields automatically update to match the index's partition and sort key.\n\nAlways prefer a GSI query over a Scan when you know the access pattern.",
       "targetApps": [
         "dataorbit"
       ]
@@ -177,7 +196,7 @@
       "badge": "TIP",
       "badgeTone": "success",
       "title": "Keep the tray popup open",
-      "body": "Hold ⌥ (Option) while clicking the menu-bar icon and the popup stays pinned — useful when you want to watch wattage drift while doing something else.",
+      "body": "By default the tray popup hides when it loses focus. Hold ⌥ (Option) while clicking the menu-bar icon and the popup stays pinned — useful when you want to watch wattage drift while you do something else.",
       "targetApps": [
         "wattsorbit"
       ]
@@ -186,14 +205,14 @@
       "id": "advertise-with-slothlabs",
       "type": "ad",
       "priority": 2,
-      "publishedAt": "2026-07-26T00:00:00Z",
+      "publishedAt": "2026-05-01T00:00:00Z",
       "badge": "SPONSOR",
       "badgeTone": "neutral",
       "title": "Advertise with SlothLabs",
-      "body": "Reach thousands of macOS developers, AWS engineers, and Kubernetes users. Sponsored placements appear in every Orbit app's news tab and are clearly labelled.",
+      "body": "Reach thousands of macOS developers, infra engineers, and AWS/Kubernetes power users. Sponsored placements appear in every Orbit app's news tab and are clearly labelled.",
       "sponsored": true,
       "action": {
-        "label": "See advertising options",
+        "label": "Sponsor a slot",
         "url": "https://slothlabs.org/advertise"
       },
       "targetApps": [

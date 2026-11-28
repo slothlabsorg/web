@@ -16,7 +16,7 @@ import ScreenshotGrid from '@/components/ScreenshotLightbox'
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://slothlabs.org'
 const { hero, features, comparison } = wattsOrbitContent
 
-const WATTSORBIT_LAUNCH = new Date('2026-10-31T12:00:00Z')
+const WATTSORBIT_LAUNCH = new Date('2026-12-14T12:00:00Z')
 const latestRelease = allReleases.wattsorbit.releases[0]
 const isLaunched = new Date() >= WATTSORBIT_LAUNCH
 
@@ -107,7 +107,6 @@ function Hero() {
                 app={APPS.wattsorbit}
                 subscribeUrl="/wattsorbit"
                 buttonLabel={hero.ctaPrimary}
-                launchingSoon={!isLaunched}
                 className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-bold text-sm hover:brightness-110 transition-all hover:-translate-y-0.5"
                 style={{ background: ACCENT, color: BG_BASE }}
               />
@@ -444,7 +443,6 @@ function CTA() {
               app={APPS.wattsorbit}
               subscribeUrl="/wattsorbit"
               buttonLabel="Download — Free"
-              launchingSoon={!isLaunched}
               className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-bold text-sm hover:brightness-110 transition-all hover:-translate-y-0.5"
               style={{ background: ACCENT, color: BG_BASE }}
             />

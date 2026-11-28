@@ -1,12 +1,10 @@
 import type { Metadata } from 'next'
-import { readFileSync } from 'node:fs'
-import { join } from 'node:path'
 import Link from 'next/link'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import ScrollReveal from '@/components/ScrollReveal'
 import CustomCursor from '@/components/CustomCursor'
-import { BackgroundSelector } from '@/components/WebGLBackgrounds'
+import HeroParallaxBg from '@/components/HeroParallaxBg'
 import ProductCarousel from '@/components/ProductCarousel'
 import SupportBanner from '@/components/SupportBanner'
 import HeroMascotRotator from '@/components/HeroMascotRotator'
@@ -70,7 +68,7 @@ function Hero() {
     <section className="relative noise" style={{ minHeight: 'min(100vh, 720px)' }}>
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute inset-0 bg-[#050d1f]" />
-        <BackgroundSelector />
+        <HeroParallaxBg />
         <div className="absolute inset-0 pointer-events-none overflow-hidden">
           <div
             className="absolute rounded-full opacity-60 blur-[120px]"
@@ -154,12 +152,6 @@ function Products() {
           // to "live" the moment UTC midnight rolls over while it's still the prior day in the US.
           const launchTsUtcNoon = (s?: string): number => {
             if (!s) return NaN
-            // Strict parser: only accept "Month DD, YYYY" (e.g. "June 15, 2026"). Strings like
-            // "TBD 2026" would otherwise parse via V8's permissive fallback to Jan 1 of that
-            // year and incorrectly flip the card to "Live" months early.
-            if (!/^(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+\d{4}$/.test(s)) {
-              return NaN
-            }
             const d = new Date(s)
             if (isNaN(d.getTime())) return NaN
             return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate(), 12, 0, 0)
@@ -197,14 +189,12 @@ function Products() {
 // ── Launch Roadmap ─────────────────────────────────────────────────────────────
 
 const RAW_ROADMAP = [
-  { name: 'CloudOrbit',   launchDate: '2026-10-31', date: 'Oct 31',   desc: 'AWS session manager',             accent: '#00D4FF', icon: '☁️', slug: '/cloudorbit' },
-  { name: 'WattsOrbit',   launchDate: '2026-10-31', date: 'Oct 31',   desc: 'Mac power & USB monitor',         accent: '#F59E0B', icon: '⚡', slug: '/wattsorbit' },
-  { name: 'DataOrbit',    launchDate: '2026-10-31', date: 'Oct 31',   desc: 'DynamoDB & CouchDB query client', accent: '#8B5CF6', icon: '🗄️', slug: '/dataorbit' },
-  { name: 'klight',       launchDate: '2026-12-15', date: 'Dec 15',   desc: 'K8s dev environments for teams',  accent: '#B4FF3C', icon: '🚀', slug: '/klight' },
-  { name: 'ProxyOrbit',   launchDate: '2026-11-15', date: 'Nov 15',  desc: 'HTTP/HTTPS proxy inspector',      accent: '#94A3B8', icon: '🔍', slug: '/proxyorbit' },
-  { name: 'BastionOrbit', launchDate: '2026-11-30', date: 'Nov 30',  desc: 'SSH tunnel manager',              accent: '#10B981', icon: '🔐', slug: '/bastionorbit' },
-  { name: 'runtime-orbit', launchDate: '2026-08-15', date: 'Aug 15', desc: "Borrow a machine's container runtime", accent: '#4F8CFF', icon: '🛰️', slug: '/runtime-orbit' },
-  { name: 'RAGorbit',      launchDate: '2026-09-05', date: 'Sep 5',  desc: 'Visual RAG builder with deployable codegen', accent: '#D946EF', icon: '🛰️', slug: '/ragorbit' },
+  { name: 'CloudOrbit',   launchDate: '2026-11-30', date: 'Nov 30',  desc: 'AWS session manager',             accent: '#00D4FF', icon: '☁️', slug: '/cloudorbit' },
+  { name: 'WattsOrbit',   launchDate: '2026-12-14', date: 'Dec 14',  desc: 'Mac power & USB monitor',         accent: '#F59E0B', icon: '⚡', slug: '/wattsorbit' },
+  { name: 'DataOrbit',    launchDate: '2026-12-28', date: 'Dec 28',  desc: 'DynamoDB & CouchDB query client', accent: '#8B5CF6', icon: '🗄️', slug: '/dataorbit' },
+  { name: 'klight',       launchDate: '2027-01-25', date: 'Jan 25',  desc: 'K8s dev environments for teams',  accent: '#B4FF3C', icon: '🚀', slug: '/klight' },
+  { name: 'ProxyOrbit',   launchDate: '2027-02-08', date: 'Feb 8',   desc: 'HTTP/HTTPS proxy inspector',      accent: '#94A3B8', icon: '🔍', slug: '/proxyorbit' },
+  { name: 'BastionOrbit', launchDate: '2027-02-22', date: 'Feb 22',  desc: 'SSH tunnel manager',              accent: '#10B981', icon: '🔐', slug: '/bastionorbit' },
 ]
 
 // Compute status at build time — live items first, then upcoming by date.
@@ -438,7 +428,6 @@ function WhyRust() {
 // ── Page ──────────────────────────────────────────────────────────────────────
 
 // ── Other Tools teaser ────────────────────────────────────────────────────────
-import { LIBRARY_LIST } from '@/data/libraries'
 
 function OtherTools() {
   return (
@@ -451,7 +440,7 @@ function OtherTools() {
               Other tools
             </h2>
             <p className="text-[#8BA3C7] text-sm mt-1 max-w-md">
-              IDE plugins, CLI tools, and polyglot developer libraries — all free, all open source.
+              IDE plugins, scripts, and one-trick tools for the gaps the Orbit suite doesn&apos;t cover.
             </p>
           </div>
           <Link
@@ -462,8 +451,7 @@ function OtherTools() {
           </Link>
         </ScrollReveal>
 
-        {/* Mermaid Preview */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <ScrollReveal>
             <Link
               href="/mermaid-preview"
@@ -477,150 +465,33 @@ function OtherTools() {
                   <div className="flex items-center gap-2 flex-wrap">
                     <h3 className="font-bold text-white text-sm" style={{ fontFamily: 'Syne, sans-serif' }}>Mermaid Preview</h3>
                     <span className="text-[10px] px-2 py-0.5 rounded-full border font-semibold" style={{ color: '#FF3670', borderColor: '#FF367040', background: '#FF367012' }}>
-                      Live
+                      Released
                     </span>
                   </div>
-                  <p className="text-[10px] text-[#4A6080] mt-0.5">JetBrains Plugin</p>
+                  <p className="text-[10px] text-[#4A6080] mt-0.5">JetBrains Plugin · v0.1.0</p>
                 </div>
               </div>
               <p className="text-[#8BA3C7] text-xs leading-relaxed">
                 Live Mermaid diagram preview in a side panel. Per-block toggle, 250ms refresh, offline. All JetBrains IDEs 2023.3+.
               </p>
-              <span className="inline-flex items-center gap-1 text-xs font-semibold mt-4 block" style={{ color: '#FF3670' }}>
+              <div className="flex gap-1.5 mt-3 flex-wrap">
+                {['JetBrains', 'Mermaid', 'Markdown'].map(tag => (
+                  <span key={tag} className="px-2 py-0.5 rounded-full text-[10px] bg-[#0d1b3e] text-[#4A6080] border border-[#1a3060]">{tag}</span>
+                ))}
+              </div>
+              <span className="inline-flex items-center gap-1 text-xs font-semibold mt-4" style={{ color: '#FF3670' }}>
                 Learn more →
               </span>
             </Link>
           </ScrollReveal>
-        </div>
 
-        {/* Developer libraries */}
-        <ScrollReveal>
-          <div className="flex items-center gap-2 mb-4 mt-2">
-            <span className="text-xs font-semibold tracking-widest uppercase text-[#4A6080]">Developer libraries</span>
-            <span className="text-[10px] px-2 py-0.5 rounded-full border border-[#1a3060] text-[#4A6080]">Rust · TS · Kotlin</span>
-          </div>
-        </ScrollReveal>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {LIBRARY_LIST.map((lib, i) => (
-            <ScrollReveal key={lib.slug} delay={i * 60}>
-              <Link
-                href={`/${lib.slug}`}
-                className="group block rounded-2xl p-5 border border-[#1a3060] bg-[#060d1e] hover:-translate-y-1 transition-all duration-200"
-                style={{ ['--hover-border' as string]: `${lib.accent}40` }}
-              >
-                <div className="flex items-start gap-3 mb-3">
-                  <div className="w-10 h-10 rounded-xl flex items-center justify-center text-xl flex-shrink-0 group-hover:scale-110 transition-transform"
-                    style={{ background: `${lib.accent}12`, border: `1px solid ${lib.accent}30` }}>
-                    {lib.icon}
-                  </div>
-                  <div className="min-w-0">
-                    <h3 className="font-bold text-white text-sm font-mono" style={{ fontFamily: 'monospace' }}>{lib.name}</h3>
-                    <p className="text-[10px] text-[#4A6080] mt-0.5">{lib.tags.slice(0, 3).join(' · ')}</p>
-                  </div>
-                </div>
-                <p className="text-[#8BA3C7] text-xs leading-relaxed line-clamp-3">{lib.tagline}</p>
-                <div className="flex items-center justify-between mt-4">
-                  <div className="flex gap-1 flex-wrap">
-                    {lib.install.npm && (
-                      <code className="text-[10px] px-1.5 py-0.5 rounded bg-[#0d1b3e] text-[#4A6080] font-mono">npm i {lib.install.npm.replace('npm i ', '')}</code>
-                    )}
-                  </div>
-                  <span className="text-xs font-semibold flex-shrink-0 ml-2" style={{ color: lib.accent }}>→</span>
-                </div>
-              </Link>
-            </ScrollReveal>
-          ))}
-        </div>
-      </div>
-    </section>
-  )
-}
-
-// ── Latest News ───────────────────────────────────────────────────────────────
-type NewsItem = {
-  id: string
-  type: string
-  priority: number
-  publishedAt: string
-  badge?: string
-  badgeTone?: string
-  title: string
-  body: string
-  action?: { label: string; url: string }
-  targetApps: string[]
-  sponsored?: boolean
-}
-
-function loadLatestNews(limit = 3): NewsItem[] {
-  try {
-    const raw = readFileSync(join(process.cwd(), 'public', 'news', 'feed.json'), 'utf8')
-    const feed: { items: NewsItem[] } = JSON.parse(raw)
-    return (feed.items ?? [])
-      .filter(i => !i.sponsored && i.type !== 'ad')
-      .slice(0, limit)
-  } catch { return [] }
-}
-
-const TONE_STYLE: Record<string, { bg: string; color: string }> = {
-  primary: { bg: '#00D4FF20', color: '#7DD9FF' },
-  success: { bg: '#10B98120', color: '#34D399' },
-  warning: { bg: '#F59E0B20', color: '#FBBF24' },
-  danger: { bg: '#F8717120', color: '#F87171' },
-  neutral: { bg: '#94A3B820', color: '#CBD5E1' },
-}
-
-function LatestNews() {
-  const items = loadLatestNews(3)
-  if (items.length === 0) return null
-  return (
-    <section className="py-16 border-t border-[#0e1f3a]">
-      <div className="site-container">
-        <ScrollReveal className="flex items-end justify-between gap-4 mb-8">
-          <div>
-            <span className="text-xs font-semibold tracking-widest uppercase text-[#4A6080]">Latest from SlothLabs</span>
-            <h2 className="text-2xl md:text-3xl font-bold text-white mt-1" style={{ fontFamily: 'Syne, sans-serif' }}>News & updates</h2>
-          </div>
-          <Link href="/news" className="flex-shrink-0 text-sm font-medium text-[#4DA6FF] hover:text-white transition-colors">
-            All news →
-          </Link>
-        </ScrollReveal>
-        <div className="grid md:grid-cols-3 gap-4">
-          {items.map((item, i) => {
-            const tone = TONE_STYLE[item.badgeTone ?? 'neutral'] ?? TONE_STYLE.neutral
-            const bodyPreview = item.body.replace(/\*\*(.+?)\*\*/g, '$1').replace(/^##.*$/gm, '').replace(/^- /gm, '').trim().slice(0, 120)
-            return (
-              <ScrollReveal key={item.id} delay={i * 80}>
-                <div
-                  className="rounded-2xl p-5 border h-full flex flex-col gap-3 hover:-translate-y-0.5 transition-transform duration-200"
-                  style={{ background: '#0d1124', borderColor: '#1a2040' }}
-                >
-                  {item.badge && (
-                    <span
-                      className="self-start text-[10px] font-bold px-2.5 py-0.5 rounded-full tracking-wider"
-                      style={{ background: tone.bg, color: tone.color }}
-                    >
-                      {item.badge}
-                    </span>
-                  )}
-                  <h3 className="text-sm font-semibold text-white leading-snug" style={{ fontFamily: 'Syne, sans-serif' }}>
-                    {item.title}
-                  </h3>
-                  <p className="text-xs text-[#8BA3C7] leading-relaxed flex-1">
-                    {bodyPreview}{bodyPreview.length >= 120 ? '…' : ''}
-                  </p>
-                  {item.action?.url && (
-                    <Link
-                      href={item.action.url}
-                      className="text-xs font-medium transition-colors hover:opacity-80 mt-auto"
-                      style={{ color: '#00D4FF' }}
-                    >
-                      {item.action.label} →
-                    </Link>
-                  )}
-                </div>
-              </ScrollReveal>
-            )
-          })}
+          {/* Placeholder — more coming */}
+          <ScrollReveal delay={80}>
+            <div className="rounded-2xl p-5 border border-dashed border-[#1a3060] bg-[#040810] flex flex-col items-center justify-center text-center gap-2 min-h-[180px]">
+              <span className="text-2xl opacity-40">🦥</span>
+              <p className="text-xs text-[#2a3a54]">More tools coming soon</p>
+            </div>
+          </ScrollReveal>
         </div>
       </div>
     </section>
@@ -638,7 +509,6 @@ export default function HomePage() {
       <Products />
       <LaunchRoadmap />
       <OtherTools />
-      <LatestNews />
       <WhyRust />
       <SupportBanner />
       <Footer />

@@ -19,7 +19,7 @@ import { LiveVersion } from '@/lib/useLatestRelease'
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://slothlabs.org'
 const { hero, features, comparison, screenshots } = dataOrbitContent
 
-const DATAORBIT_LAUNCH = new Date('2026-10-31T12:00:00Z')
+const DATAORBIT_LAUNCH = new Date('2026-12-28T12:00:00Z')
 const isLaunched = new Date() >= DATAORBIT_LAUNCH
 const hasRelease = allReleases.dataorbit.releases.length > 0
 const showDownload = hasRelease && isLaunched
@@ -108,7 +108,6 @@ function Hero() {
                 app={APPS.dataorbit}
                 subscribeUrl="/dataorbit"
                 buttonLabel="Download DataOrbit"
-                launchingSoon={!showDownload}
                 className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-bold text-sm hover:brightness-110 transition-all hover:-translate-y-0.5"
                 style={{ background: ACCENT, color: '#060614' }}
               />
@@ -317,7 +316,7 @@ function CTA() {
           <p className="text-[#8BA3C7] text-lg mt-2">
             {showDownload
               ? 'DataOrbit is live. Free forever. Native Rust binary.'
-              : 'DataOrbit launches Saturday, October 31, 2026. Subscribe to hear when it drops.'}
+              : 'DataOrbit launches Monday, December 28, 2026. Subscribe to hear when it drops.'}
           </p>
           <div className="mt-3 flex justify-center">
             <LaunchBanner variant="subtle" launchDate={DATAORBIT_LAUNCH} accent={ACCENT} />
@@ -329,7 +328,6 @@ function CTA() {
               app={APPS.dataorbit}
               subscribeUrl="/dataorbit"
               buttonLabel="Download DataOrbit"
-              launchingSoon={!showDownload}
               className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-bold text-sm hover:brightness-110 transition-all hover:-translate-y-0.5"
               style={{ background: ACCENT, color: '#060614' }}
             />

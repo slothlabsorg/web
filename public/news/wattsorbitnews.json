@@ -2,16 +2,28 @@
   "version": 1,
   "items": [
     {
-      "id": "wo-v130-release",
+      "id": "wo-public-launch-dec-14",
+      "type": "announcement",
+      "priority": 10,
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "badge": "LAUNCH",
+      "badgeTone": "primary",
+      "title": "WattsOrbit ships publicly Monday December 14, 2026",
+      "body": "WattsOrbit goes public on **Monday December 14** — two weeks after CloudOrbit, on our every-other-Monday release train.\n\n- Real-time watts in / watts out\n- Per-USB-device wattage breakdown\n- Battery cycles, temperature, and capacity\n- Smart notifications (weak charger, low battery, 80% charge limit)\n\nFree and open source. MIT.",
+      "action": { "label": "Subscribe for updates", "url": "https://slothlabs.org/wattsorbit" },
+      "targetApps": ["wattsorbit"]
+    },
+    {
+      "id": "wo-v110-release",
       "type": "changelog",
-      "priority": 8,
-      "publishedAt": "2026-06-02T00:00:00Z",
+      "priority": 7,
+      "publishedAt": "2026-05-20T00:00:00Z",
       "badge": "UPDATE",
       "badgeTone": "primary",
-      "title": "WattsOrbit v1.3.0",
-      "body": "## What's new\n\n- **NewsBell** in the tray popup — unread dot and release notes dropdown\n- **News screen** in the Dashboard with markdown rendering and pull-to-refresh\n- **UpdaterModal** — changelog, download progress, in-app install\n- **Homebrew Cask** auto-updates on every release",
+      "title": "WattsOrbit v1.1.0",
+      "body": "## What's new\n\n- **NewsBell in the tray popup** — unread dot and release-notes dropdown\n- **News screen** in the Dashboard with markdown rendering and pull-to-refresh\n- **UpdaterModal** replaces the old banner — changelog, download progress, in-app install\n- **Homebrew Cask** auto-updates on every release publish",
       "collapsed": false,
-      "action": { "label": "Full changelog", "url": "https://github.com/slothlabsorg/wattsorbit/releases" },
+      "action": { "label": "Full changelog", "url": "https://github.com/slothlabsorg/wattsorbit/releases/tag/v1.1.0" },
       "targetApps": ["wattsorbit"]
     },
     {
@@ -22,7 +34,7 @@
       "badge": "TIP",
       "badgeTone": "success",
       "title": "Keep the tray popup open",
-      "body": "Hold ⌥ (Option) while clicking the menu-bar icon and the popup stays pinned — useful when you want to watch wattage drift while doing something else.",
+      "body": "By default the tray popup hides when it loses focus. Hold ⌥ (Option) while clicking the menu-bar icon and the popup stays pinned — useful when you want to watch wattage drift while you do something else.",
       "targetApps": ["wattsorbit"]
     }
   ]

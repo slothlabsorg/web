@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "dro-launch-jan-11",
+      "type": "announcement",
+      "priority": 8,
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "badge": "NEW",
+      "badgeTone": "primary",
+      "title": "DropOrbit launches Monday January 11, 2027",
+      "body": "DropOrbit goes public on **Monday January 11, 2027** — cross-platform, local-first file sharing as the fourth every-other-Monday release.\n\n- AirDrop-like speed without the Apple-only lock-in\n- macOS, Windows, Linux, iOS, and Android\n- E2E encrypted on your LAN — no cloud relay\n- No accounts, no upload caps\n\nSign up at slothlabs.org/next/droporbit to hear when downloads open.",
+      "action": { "label": "Subscribe for updates", "url": "https://slothlabs.org/next/droporbit" },
+      "targetApps": ["droporbit"]
+    }
+  ]
+}
