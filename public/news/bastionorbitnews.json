@@ -2,14 +2,14 @@
   "version": 1,
   "items": [
     {
-      "id": "bo-launch-feb-22",
+      "id": "bo-launch-feb-8",
       "type": "announcement",
       "priority": 8,
-      "publishedAt": "2026-11-28T00:00:00Z",
+      "publishedAt": "2026-12-21T00:00:00Z",
       "badge": "NEW",
       "badgeTone": "primary",
-      "title": "BastionOrbit launches Monday February 22, 2027",
-      "body": "BastionOrbit ships on **Monday February 22, 2027** — the seventh slot on the every-other-Monday Orbit calendar.\n\n- One-click port forwarding through bastion hosts\n- Auto-expiry TTL — never leave a tunnel open overnight\n- Multi-bastion management with connectivity probing\n- Pairs with DataOrbit for tunneled DB connections\n\nReal `ssh -N -L` processes — no protocol reimplementation. Free forever.",
+      "title": "BastionOrbit launches Monday February 8, 2027",
+      "body": "BastionOrbit ships on **Monday February 8, 2027** — the seventh and final slot on the weekly Monday Orbit calendar.\n\n- One-click port forwarding through bastion hosts\n- Auto-expiry TTL — never leave a tunnel open overnight\n- Multi-bastion management with connectivity probing\n- Pairs with DataOrbit for tunneled DB connections\n\nReal `ssh -N -L` processes — no protocol reimplementation. Free forever.",
       "action": { "label": "Subscribe for updates", "url": "https://slothlabs.org/bastionorbit" },
       "targetApps": ["bastionorbit"]
     }

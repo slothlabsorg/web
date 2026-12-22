@@ -2,14 +2,14 @@
   "version": 1,
   "items": [
     {
-      "id": "slothlabs-roadmap-nov-2026",
+      "id": "slothlabs-roadmap-dec-2026",
       "type": "news",
       "priority": 6,
-      "publishedAt": "2026-11-28T00:00:00Z",
+      "publishedAt": "2026-12-21T00:00:00Z",
       "badge": "NEW",
       "badgeTone": "neutral",
-      "title": "Orbit launches — every other Monday",
-      "body": "**Mermaid Preview** is live. The Orbit apps ship on an **every-other-Monday** cadence starting **Monday November 30, 2026**:\n\n**CloudOrbit** Nov 30 → **WattsOrbit** Dec 14 → **DataOrbit** Dec 28 → **DropOrbit** Jan 11 → **klight** Jan 25 → **ProxyOrbit** Feb 8 → **BastionOrbit** Feb 22.\n\nAll free, all native, all open source.",
+      "title": "Orbit launches — a new app every Monday",
+      "body": "**Mermaid Preview** is live. The Orbit apps ship on a **weekly** cadence — one app every Monday — starting **Monday December 28, 2026**:\n\n**CloudOrbit** Dec 28 → **WattsOrbit** Jan 4 → **DataOrbit** Jan 11 → **DropOrbit** Jan 18 → **klight** Jan 25 → **ProxyOrbit** Feb 1 → **BastionOrbit** Feb 8.\n\nAll free, all native, all open source.",
       "collapsed": false,
       "action": {
         "label": "See the roadmap",

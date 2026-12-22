@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T07:03:10.436Z",
+  "generatedAt": "2026-12-22T02:10:43.901Z",
   "items": [
     {
-      "id": "wo-public-launch-dec-14",
+      "id": "wo-public-launch-jan-4",
       "type": "announcement",
       "priority": 10,
-      "publishedAt": "2026-11-28T00:00:00Z",
+      "publishedAt": "2026-12-21T00:00:00Z",
       "badge": "LAUNCH",
       "badgeTone": "primary",
-      "title": "WattsOrbit ships publicly Monday December 14, 2026",
-      "body": "WattsOrbit goes public on **Monday December 14** — two weeks after CloudOrbit, on our every-other-Monday release train.\n\n- Real-time watts in / watts out\n- Per-USB-device wattage breakdown\n- Battery cycles, temperature, and capacity\n- Smart notifications (weak charger, low battery, 80% charge limit)\n\nFree and open source. MIT.",
+      "title": "WattsOrbit ships publicly Monday January 4, 2027",
+      "body": "WattsOrbit goes public on **Monday January 4** — one week after CloudOrbit, on our weekly Monday release train.\n\n- Real-time watts in / watts out\n- Per-USB-device wattage breakdown\n- Battery cycles, temperature, and capacity\n- Smart notifications (weak charger, low battery, 80% charge limit)\n\nFree and open source. MIT.",
       "action": {
         "label": "Subscribe for updates",
         "url": "https://slothlabs.org/wattsorbit"
@@ -20,14 +20,14 @@
       ]
     },
     {
-      "id": "co-launch-nov-30",
+      "id": "co-launch-dec-28",
       "type": "announcement",
       "priority": 9,
-      "publishedAt": "2026-11-28T00:00:00Z",
+      "publishedAt": "2026-12-21T00:00:00Z",
       "badge": "NEW",
       "badgeTone": "primary",
-      "title": "CloudOrbit launches Monday November 30, 2026",
-      "body": "The first stable build of CloudOrbit drops on **Monday November 30** — kickoff for our **every-other-Monday** Orbit rollout, starting the coming Monday.\n\n- AWS SSO session manager, no terminal needed\n- Auto-updates kubeconfig as you switch profiles\n- Detects EKS clusters from your active session\n- Works behind Cloudflare and corporate proxies\n\nFree, native Rust binary. Sign up to get notified the moment it ships.",
+      "title": "CloudOrbit launches Monday December 28, 2026",
+      "body": "The first stable build of CloudOrbit drops on **Monday December 28** — kickoff for our **weekly** Orbit rollout — a new app ships every Monday after that.\n\n- AWS SSO session manager, no terminal needed\n- Auto-updates kubeconfig as you switch profiles\n- Detects EKS clusters from your active session\n- Works behind Cloudflare and corporate proxies\n\nFree, native Rust binary. Sign up to get notified the moment it ships.",
       "action": {
         "label": "Subscribe for updates",
         "url": "https://slothlabs.org/cloudorbit"
@@ -37,14 +37,14 @@
       ]
     },
     {
-      "id": "do-launch-dec-28",
+      "id": "do-launch-jan-11",
       "type": "announcement",
       "priority": 9,
-      "publishedAt": "2026-11-28T00:00:00Z",
+      "publishedAt": "2026-12-21T00:00:00Z",
       "badge": "NEW",
       "badgeTone": "primary",
-      "title": "DataOrbit launches Monday December 28, 2026",
-      "body": "The native DynamoDB GUI for macOS now ships **Monday December 28** — third slot on the every-other-Monday Orbit rollout.\n\n- Live DynamoDB Streams\n- Cross-table joins (inner / left / left-anti / right / right-anti)\n- Full query history\n- No Electron, no JVM warm-up — pure Rust + Tauri\n\nFree forever. MIT licensed.",
+      "title": "DataOrbit launches Monday January 11, 2027",
+      "body": "The native DynamoDB GUI for macOS now ships **Monday January 11** — third slot on the weekly Monday Orbit rollout.\n\n- Live DynamoDB Streams\n- Cross-table joins (inner / left / left-anti / right / right-anti)\n- Full query history\n- No Electron, no JVM warm-up — pure Rust + Tauri\n\nFree forever. MIT licensed.",
       "action": {
         "label": "Subscribe for updates",
         "url": "https://slothlabs.org/dataorbit"
@@ -72,14 +72,14 @@
       ]
     },
     {
-      "id": "bo-launch-feb-22",
+      "id": "bo-launch-feb-8",
       "type": "announcement",
       "priority": 8,
-      "publishedAt": "2026-11-28T00:00:00Z",
+      "publishedAt": "2026-12-21T00:00:00Z",
       "badge": "NEW",
       "badgeTone": "primary",
-      "title": "BastionOrbit launches Monday February 22, 2027",
-      "body": "BastionOrbit ships on **Monday February 22, 2027** — the seventh slot on the every-other-Monday Orbit calendar.\n\n- One-click port forwarding through bastion hosts\n- Auto-expiry TTL — never leave a tunnel open overnight\n- Multi-bastion management with connectivity probing\n- Pairs with DataOrbit for tunneled DB connections\n\nReal `ssh -N -L` processes — no protocol reimplementation. Free forever.",
+      "title": "BastionOrbit launches Monday February 8, 2027",
+      "body": "BastionOrbit ships on **Monday February 8, 2027** — the seventh and final slot on the weekly Monday Orbit calendar.\n\n- One-click port forwarding through bastion hosts\n- Auto-expiry TTL — never leave a tunnel open overnight\n- Multi-bastion management with connectivity probing\n- Pairs with DataOrbit for tunneled DB connections\n\nReal `ssh -N -L` processes — no protocol reimplementation. Free forever.",
       "action": {
         "label": "Subscribe for updates",
         "url": "https://slothlabs.org/bastionorbit"
@@ -89,14 +89,14 @@
       ]
     },
     {
-      "id": "dro-launch-jan-11",
+      "id": "dro-launch-jan-18",
       "type": "announcement",
       "priority": 8,
-      "publishedAt": "2026-11-28T00:00:00Z",
+      "publishedAt": "2026-12-21T00:00:00Z",
       "badge": "NEW",
       "badgeTone": "primary",
-      "title": "DropOrbit launches Monday January 11, 2027",
-      "body": "DropOrbit goes public on **Monday January 11, 2027** — cross-platform, local-first file sharing as the fourth every-other-Monday release.\n\n- AirDrop-like speed without the Apple-only lock-in\n- macOS, Windows, Linux, iOS, and Android\n- E2E encrypted on your LAN — no cloud relay\n- No accounts, no upload caps\n\nSign up at slothlabs.org/next/droporbit to hear when downloads open.",
+      "title": "DropOrbit launches Monday January 18, 2027",
+      "body": "DropOrbit goes public on **Monday January 18, 2027** — cross-platform, local-first file sharing as the fourth weekly Monday release.\n\n- AirDrop-like speed without the Apple-only lock-in\n- macOS, Windows, Linux, iOS, and Android\n- E2E encrypted on your LAN — no cloud relay\n- No accounts, no upload caps\n\nSign up at slothlabs.org/next/droporbit to hear when downloads open.",
       "action": {
         "label": "Subscribe for updates",
         "url": "https://slothlabs.org/next/droporbit"
@@ -106,14 +106,14 @@
       ]
     },
     {
-      "id": "kl-launch-jan-25",
+      "id": "kl-launch-jan-25-weekly",
       "type": "announcement",
       "priority": 8,
-      "publishedAt": "2026-11-28T00:00:00Z",
+      "publishedAt": "2026-12-21T00:00:00Z",
       "badge": "NEW",
       "badgeTone": "primary",
       "title": "klight launches Monday January 25, 2027",
-      "body": "klight is locked for **Monday January 25, 2027** — fifth on the every-other-Monday Orbit schedule.\n\n- Full-stack Kubernetes envs in two commands\n- Postgres, Kafka, Redis spin up in the right order\n- Each developer gets their own namespace\n- Local minikube, team sync, or remote EKS / GKE / AKS — same CLI\n\nOpen source under MIT. Sign up to get notified when we open the download.",
+      "body": "klight is locked for **Monday January 25, 2027** — fifth on the weekly Monday Orbit schedule.\n\n- Full-stack Kubernetes envs in two commands\n- Postgres, Kafka, Redis spin up in the right order\n- Each developer gets their own namespace\n- Local minikube, team sync, or remote EKS / GKE / AKS — same CLI\n\nOpen source under MIT. Sign up to get notified when we open the download.",
       "action": {
         "label": "Subscribe for updates",
         "url": "https://slothlabs.org/klight"
@@ -123,14 +123,14 @@
       ]
     },
     {
-      "id": "po-launch-feb-8",
+      "id": "po-launch-feb-1",
       "type": "announcement",
       "priority": 8,
-      "publishedAt": "2026-11-28T00:00:00Z",
+      "publishedAt": "2026-12-21T00:00:00Z",
       "badge": "NEW",
       "badgeTone": "primary",
-      "title": "ProxyOrbit launches Monday February 8, 2027",
-      "body": "ProxyOrbit goes public on **Monday February 8, 2027** — slot six on the every-other-Monday train, after klight.\n\n- Capture HTTP/HTTPS from any Mac app\n- Filter by method, status, host, path\n- Real-time request log with body inspection\n- Native Rust + Hyper + Tokio — under 30 MB at idle\n\nNo subscription, no $50 license. MIT.",
+      "title": "ProxyOrbit launches Monday February 1, 2027",
+      "body": "ProxyOrbit goes public on **Monday February 1, 2027** — slot six on the weekly Monday train, after klight.\n\n- Capture HTTP/HTTPS from any Mac app\n- Filter by method, status, host, path\n- Real-time request log with body inspection\n- Native Rust + Hyper + Tokio — under 30 MB at idle\n\nNo subscription, no $50 license. MIT.",
       "action": {
         "label": "Subscribe for updates",
         "url": "https://slothlabs.org/proxyorbit"
@@ -158,14 +158,14 @@
       ]
     },
     {
-      "id": "slothlabs-roadmap-nov-2026",
+      "id": "slothlabs-roadmap-dec-2026",
       "type": "news",
       "priority": 6,
-      "publishedAt": "2026-11-28T00:00:00Z",
+      "publishedAt": "2026-12-21T00:00:00Z",
       "badge": "NEW",
       "badgeTone": "neutral",
-      "title": "Orbit launches — every other Monday",
-      "body": "**Mermaid Preview** is live. The Orbit apps ship on an **every-other-Monday** cadence starting **Monday November 30, 2026**:\n\n**CloudOrbit** Nov 30 → **WattsOrbit** Dec 14 → **DataOrbit** Dec 28 → **DropOrbit** Jan 11 → **klight** Jan 25 → **ProxyOrbit** Feb 8 → **BastionOrbit** Feb 22.\n\nAll free, all native, all open source.",
+      "title": "Orbit launches — a new app every Monday",
+      "body": "**Mermaid Preview** is live. The Orbit apps ship on a **weekly** cadence — one app every Monday — starting **Monday December 28, 2026**:\n\n**CloudOrbit** Dec 28 → **WattsOrbit** Jan 4 → **DataOrbit** Jan 11 → **DropOrbit** Jan 18 → **klight** Jan 25 → **ProxyOrbit** Feb 1 → **BastionOrbit** Feb 8.\n\nAll free, all native, all open source.",
       "collapsed": false,
       "action": {
         "label": "See the roadmap",

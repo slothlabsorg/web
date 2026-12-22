@@ -27,7 +27,7 @@ const BG_BASE    = '#070a0f'
 const BG_CARD    = '#0c1018'
 const BORDER     = '#1e2535'
 
-const PROXYORBIT_LAUNCH = new Date('2027-02-08T12:00:00Z')
+const PROXYORBIT_LAUNCH = new Date('2027-02-01T12:00:00Z')
 const isLaunched = new Date() >= PROXYORBIT_LAUNCH
 const hasRelease = allReleases.proxyorbit.releases.length > 0
 const showDownload = hasRelease && isLaunched
@@ -363,7 +363,7 @@ function CTA() {
           <p className="text-lg mt-2" style={{ color: '#64748B' }}>
             {showDownload
               ? 'ProxyOrbit is live. Free, native, forever.'
-              : 'ProxyOrbit launches Monday, February 8, 2027. Subscribe to hear when it drops.'}
+              : 'ProxyOrbit launches Monday, February 1, 2027. Subscribe to hear when it drops.'}
           </p>
           <div className="mt-3 flex justify-center">
             <LaunchBanner variant="subtle" launchDate={PROXYORBIT_LAUNCH} accent={ACCENT_HI} />

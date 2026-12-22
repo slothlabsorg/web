@@ -5,12 +5,12 @@ import { usePathname } from 'next/navigation'
 
 const PRODUCTS = [
   { icon: '🧜', name: 'Mermaid Preview', href: '/mermaid-preview', badge: 'Released', accent: '#FF3670' },
-  { icon: '☁️', name: 'CloudOrbit',      href: '/cloudorbit',      badge: 'Nov 30', accent: '#00D4FF' },
-  { icon: '⚡', name: 'WattsOrbit',      href: '/wattsorbit',      badge: 'Dec 14', accent: '#F59E0B' },
-  { icon: '🗄️', name: 'DataOrbit',       href: '/dataorbit',       badge: 'Dec 28', accent: '#8B5CF6' },
+  { icon: '☁️', name: 'CloudOrbit',      href: '/cloudorbit',      badge: 'Dec 28', accent: '#00D4FF' },
+  { icon: '⚡', name: 'WattsOrbit',      href: '/wattsorbit',      badge: 'Jan 4', accent: '#F59E0B' },
+  { icon: '🗄️', name: 'DataOrbit',       href: '/dataorbit',       badge: 'Jan 11', accent: '#8B5CF6' },
   { icon: '🚀', name: 'klight',          href: '/klight',          badge: 'Jan 25', accent: '#B4FF3C' },
-  { icon: '🔍', name: 'ProxyOrbit',      href: '/proxyorbit',      badge: 'Feb 8',  accent: '#94A3B8' },
-  { icon: '🔐', name: 'BastionOrbit',    href: '/bastionorbit',    badge: 'Feb 22', accent: '#10B981' },
+  { icon: '🔍', name: 'ProxyOrbit',      href: '/proxyorbit',      badge: 'Feb 1',  accent: '#94A3B8' },
+  { icon: '🔐', name: 'BastionOrbit',    href: '/bastionorbit',    badge: 'Feb 8', accent: '#10B981' },
 ]
 
 export default function Navbar() {

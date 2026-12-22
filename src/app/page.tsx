@@ -189,12 +189,12 @@ function Products() {
 // ── Launch Roadmap ─────────────────────────────────────────────────────────────
 
 const RAW_ROADMAP = [
-  { name: 'CloudOrbit',   launchDate: '2026-11-30', date: 'Nov 30',  desc: 'AWS session manager',             accent: '#00D4FF', icon: '☁️', slug: '/cloudorbit' },
-  { name: 'WattsOrbit',   launchDate: '2026-12-14', date: 'Dec 14',  desc: 'Mac power & USB monitor',         accent: '#F59E0B', icon: '⚡', slug: '/wattsorbit' },
-  { name: 'DataOrbit',    launchDate: '2026-12-28', date: 'Dec 28',  desc: 'DynamoDB & CouchDB query client', accent: '#8B5CF6', icon: '🗄️', slug: '/dataorbit' },
+  { name: 'CloudOrbit',   launchDate: '2026-12-28', date: 'Dec 28',  desc: 'AWS session manager',             accent: '#00D4FF', icon: '☁️', slug: '/cloudorbit' },
+  { name: 'WattsOrbit',   launchDate: '2027-01-04', date: 'Jan 4',  desc: 'Mac power & USB monitor',         accent: '#F59E0B', icon: '⚡', slug: '/wattsorbit' },
+  { name: 'DataOrbit',    launchDate: '2027-01-11', date: 'Jan 11',  desc: 'DynamoDB & CouchDB query client', accent: '#8B5CF6', icon: '🗄️', slug: '/dataorbit' },
   { name: 'klight',       launchDate: '2027-01-25', date: 'Jan 25',  desc: 'K8s dev environments for teams',  accent: '#B4FF3C', icon: '🚀', slug: '/klight' },
-  { name: 'ProxyOrbit',   launchDate: '2027-02-08', date: 'Feb 8',   desc: 'HTTP/HTTPS proxy inspector',      accent: '#94A3B8', icon: '🔍', slug: '/proxyorbit' },
-  { name: 'BastionOrbit', launchDate: '2027-02-22', date: 'Feb 22',  desc: 'SSH tunnel manager',              accent: '#10B981', icon: '🔐', slug: '/bastionorbit' },
+  { name: 'ProxyOrbit',   launchDate: '2027-02-01', date: 'Feb 1',   desc: 'HTTP/HTTPS proxy inspector',      accent: '#94A3B8', icon: '🔍', slug: '/proxyorbit' },
+  { name: 'BastionOrbit', launchDate: '2027-02-08', date: 'Feb 8',  desc: 'SSH tunnel manager',              accent: '#10B981', icon: '🔐', slug: '/bastionorbit' },
 ]
 
 // Compute status at build time — live items first, then upcoming by date.

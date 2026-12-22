@@ -58,7 +58,7 @@ export default function DropOrbitPage() {
             style={{ color: ACCENT, background: ACCENT_DIM, borderColor: ACCENT_MID }}
           >
             <span className="text-lg leading-none">📡</span>
-            Launching Wednesday, December 30, 2026
+            Launching Monday, January 18, 2027
           </div>
 
           <h1

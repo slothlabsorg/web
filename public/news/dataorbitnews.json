@@ -2,14 +2,14 @@
   "version": 1,
   "items": [
     {
-      "id": "do-launch-dec-28",
+      "id": "do-launch-jan-11",
       "type": "announcement",
       "priority": 9,
-      "publishedAt": "2026-11-28T00:00:00Z",
+      "publishedAt": "2026-12-21T00:00:00Z",
       "badge": "NEW",
       "badgeTone": "primary",
-      "title": "DataOrbit launches Monday December 28, 2026",
-      "body": "The native DynamoDB GUI for macOS now ships **Monday December 28** — third slot on the every-other-Monday Orbit rollout.\n\n- Live DynamoDB Streams\n- Cross-table joins (inner / left / left-anti / right / right-anti)\n- Full query history\n- No Electron, no JVM warm-up — pure Rust + Tauri\n\nFree forever. MIT licensed.",
+      "title": "DataOrbit launches Monday January 11, 2027",
+      "body": "The native DynamoDB GUI for macOS now ships **Monday January 11** — third slot on the weekly Monday Orbit rollout.\n\n- Live DynamoDB Streams\n- Cross-table joins (inner / left / left-anti / right / right-anti)\n- Full query history\n- No Electron, no JVM warm-up — pure Rust + Tauri\n\nFree forever. MIT licensed.",
       "action": { "label": "Subscribe for updates", "url": "https://slothlabs.org/dataorbit" },
       "targetApps": ["dataorbit"]
     },

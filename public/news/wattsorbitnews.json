@@ -2,14 +2,14 @@
   "version": 1,
   "items": [
     {
-      "id": "wo-public-launch-dec-14",
+      "id": "wo-public-launch-jan-4",
       "type": "announcement",
       "priority": 10,
-      "publishedAt": "2026-11-28T00:00:00Z",
+      "publishedAt": "2026-12-21T00:00:00Z",
       "badge": "LAUNCH",
       "badgeTone": "primary",
-      "title": "WattsOrbit ships publicly Monday December 14, 2026",
-      "body": "WattsOrbit goes public on **Monday December 14** — two weeks after CloudOrbit, on our every-other-Monday release train.\n\n- Real-time watts in / watts out\n- Per-USB-device wattage breakdown\n- Battery cycles, temperature, and capacity\n- Smart notifications (weak charger, low battery, 80% charge limit)\n\nFree and open source. MIT.",
+      "title": "WattsOrbit ships publicly Monday January 4, 2027",
+      "body": "WattsOrbit goes public on **Monday January 4** — one week after CloudOrbit, on our weekly Monday release train.\n\n- Real-time watts in / watts out\n- Per-USB-device wattage breakdown\n- Battery cycles, temperature, and capacity\n- Smart notifications (weak charger, low battery, 80% charge limit)\n\nFree and open source. MIT.",
       "action": { "label": "Subscribe for updates", "url": "https://slothlabs.org/wattsorbit" },
       "targetApps": ["wattsorbit"]
     },

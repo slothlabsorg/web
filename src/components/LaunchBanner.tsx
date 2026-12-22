@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react'
 
-const DEFAULT_LAUNCH = new Date('2026-11-30T12:00:00Z')
+const DEFAULT_LAUNCH = new Date('2026-12-28T12:00:00Z')
 const DEFAULT_ACCENT = '#00D4FF'
 
 function getTimeLeft(target: Date) {
