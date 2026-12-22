@@ -69,7 +69,7 @@ export default function FundingSection({
             </p>
           </div>
           <Image
-            src="/images/opensourceslothy.webp"
+            src="/images/slothypenguin.png"
             alt="Slothy and the Linux penguin — open source forever"
             width={240}
             height={240}

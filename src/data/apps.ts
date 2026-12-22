@@ -57,7 +57,7 @@ export const APPS: Record<string, AppMeta> = {
   },
   'mermaid-preview': {
     slug: 'mermaid-preview', repo: 'mermaid-preview-plugin', name: 'Mermaid Preview',
-    icon: '/images/mermaid-preview-icon.png', accent: '#FF3670', kind: 'plugin',
+    icon: '/images/mermaid-preview-icon.svg', accent: '#FF3670', kind: 'plugin',
   },
   ragorbit: {
     slug: 'ragorbit', repo: 'ragorbit', name: 'RAGorbit',

@@ -115,7 +115,7 @@ export const allReleases: Record<string, AppReleases> = {
     appName: 'Mermaid Preview',
     slug: 'mermaid-preview',
     accent: '#FF3670',
-    icon: '/images/mermaid-preview-icon.png',
+    icon: '/images/mermaid-preview-icon.svg',
     releases: [
       {
         version: '0.2.1',

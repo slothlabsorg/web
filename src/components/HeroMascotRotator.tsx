@@ -4,8 +4,8 @@ import { useState, useEffect } from 'react'
 import { useWinterSeason } from './WinterSeason'
 
 const IMAGES = [
-  { src: '/images/sloth-mascot.webp',     alt: 'SlothLabs mascot' },
-  { src: '/images/opensourceslothy.webp', alt: 'Slothy — open source forever' },
+  { src: '/images/sloth-mascot.png',     alt: 'SlothLabs mascot' },
+  { src: '/images/opensourceslothy.png', alt: 'Slothy — open source forever' },
 ]
 
 export default function HeroMascotRotator() {
