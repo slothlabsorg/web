@@ -78,7 +78,7 @@ export default function DonateModal({ open, onClose }: Props) {
         <div className="relative h-52 bg-gradient-to-b from-[#071020] to-[#0d1b3e] overflow-hidden flex items-end justify-center">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-72 h-52 rounded-full bg-[#00D4FF]/10 blur-3xl" />
           <Image
-            src="/images/sloth-donate-banner.png"
+            src="/images/sloth-donate-banner.webp"
             alt="SlothLabs mascot"
             width={280}
             height={280}

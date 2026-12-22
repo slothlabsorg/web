@@ -23,7 +23,7 @@ export default function SupportBanner() {
                 style={{ background: '#4DA6FF' }} />
               <div
                 className="relative w-full h-full bg-contain bg-center bg-no-repeat drop-shadow-2xl"
-                style={{ backgroundImage: 'url(/images/sloth-mascot-resting.png)' }}
+                style={{ backgroundImage: 'url(/images/sloth-mascot-resting.webp)' }}
                 role="img"
                 aria-label="SlothLabs slothy mascot"
               />

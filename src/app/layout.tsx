@@ -1,3 +1,4 @@
+import WinterSeason from '@/components/WinterSeason'
 import type { Metadata, Viewport } from 'next'
 import Script from 'next/script'
 import './globals.css'
@@ -79,6 +80,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body>
+        <WinterSeason />
         {children}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-Y985GSPRPD"

@@ -1,5 +1,6 @@
 'use client'
 import { useRef, useState, useCallback, useEffect } from 'react'
+import { useWinterSeason } from './WinterSeason'
 import Link from 'next/link'
 import RuntimeOrbitCanvas from './RuntimeOrbitCanvas'
 
@@ -19,6 +20,8 @@ type Product = {
 }
 
 export default function ProductCarousel({ products }: { products: Product[] }) {
+  const winter = useWinterSeason()
+  const indicators = winter ? [{ name: 'Happy holidays', accent: '#9edfff' }, ...products] : products
   const trackRef = useRef<HTMLDivElement>(null)
   const [active, setActive] = useState(0)
 
@@ -54,7 +57,7 @@ export default function ProductCarousel({ products }: { products: Product[] }) {
   }
 
   const prev = () => scrollTo(Math.max(0, active - 1))
-  const next = () => scrollTo(Math.min(products.length - 1, active + 1))
+  const next = () => scrollTo(Math.min(indicators.length - 1, active + 1))
 
   return (
     <div className="relative">
@@ -67,6 +70,12 @@ export default function ProductCarousel({ products }: { products: Product[] }) {
         {/* Leading spacer to center first card */}
         <div className="flex-shrink-0 w-[max(1rem,calc((100%-min(320px*3+2rem*2,100%))/2))]" />
 
+        {winter && (
+          <figure data-card className="relative flex-shrink-0 w-[min(320px,80vw)] snap-center overflow-hidden rounded-2xl border-2 border-sky-300/25 bg-gradient-to-b from-[#101c40] via-[#193150] to-[#bad6df] flex flex-col justify-center items-center p-6">
+            <img src="/images/slothy-winter.webp" width="1254" height="1254" alt="Slothy in a Santa hat beside a lantern and snow-covered firs" className="w-full h-auto" />
+            <figcaption className="mt-3 text-xl font-bold text-white drop-shadow-md">Happy holidays from SlothLabs</figcaption>
+          </figure>
+        )}
         {products.map((product, i) => (
           <Link
             key={product.name}
@@ -179,7 +188,7 @@ export default function ProductCarousel({ products }: { products: Product[] }) {
       </button>
       <button
         onClick={next}
-        disabled={active === products.length - 1}
+        disabled={active === indicators.length - 1}
         aria-label="Next"
         className="hidden sm:flex absolute right-0 top-1/2 -translate-y-1/2 translate-x-2 z-10 w-9 h-9 rounded-full items-center justify-center border border-[#1a3060] bg-[#050d1f] text-[#4DA6FF] disabled:opacity-20 hover:bg-[#0d1b3e] transition-all"
       >
@@ -188,7 +197,7 @@ export default function ProductCarousel({ products }: { products: Product[] }) {
 
       {/* Dot indicators */}
       <div className="flex justify-center gap-2 mt-4">
-        {products.map((p, i) => (
+        {indicators.map((p, i) => (
           <button
             key={p.name}
             onClick={() => scrollTo(i)}

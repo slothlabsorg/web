@@ -48,7 +48,7 @@ export default function PricingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src="/images/opensourceslothy.png"
+                src="/images/opensourceslothy.webp"
                 alt="SlothLabs open source mascot"
                 width={280}
                 height={280}
