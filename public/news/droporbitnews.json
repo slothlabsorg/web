@@ -9,7 +9,7 @@
       "badge": "NEW",
       "badgeTone": "primary",
       "title": "DropOrbit launches Monday January 18, 2027",
-      "body": "DropOrbit goes public on **Monday January 18, 2027** — cross-platform, local-first file sharing as the fourth weekly Monday release.\n\n- AirDrop-like speed without the Apple-only lock-in\n- macOS, Windows, Linux, iOS, and Android\n- E2E encrypted on your LAN — no cloud relay\n- No accounts, no upload caps\n\nSign up at slothlabs.org/next/droporbit to hear when downloads open.",
+      "body": "DropOrbit goes public on **Monday January 18, 2027** — cross-platform, local-first file sharing.\n\n- AirDrop-like speed without the Apple-only lock-in\n- macOS, Windows, Linux, iOS, and Android\n- E2E encrypted on your LAN — no cloud relay\n- No accounts, no upload caps\n\nSign up at slothlabs.org/next/droporbit to hear when downloads open.",
       "action": { "label": "Subscribe for updates", "url": "https://slothlabs.org/next/droporbit" },
       "targetApps": ["droporbit"]
     }

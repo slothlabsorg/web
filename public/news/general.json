@@ -8,8 +8,8 @@
       "publishedAt": "2026-12-21T00:00:00Z",
       "badge": "NEW",
       "badgeTone": "neutral",
-      "title": "Orbit launches — a new app every Monday",
-      "body": "**Mermaid Preview** is live. The Orbit apps ship on a **weekly** cadence — one app every Monday — starting **Monday December 28, 2026**:\n\n**CloudOrbit** Dec 28 → **WattsOrbit** Jan 4 → **DataOrbit** Jan 11 → **DropOrbit** Jan 18 → **klight** Jan 25 → **ProxyOrbit** Feb 1 → **BastionOrbit** Feb 8.\n\nAll free, all native, all open source.",
+      "title": "CloudOrbit and WattsOrbit launch together on January 4",
+      "body": "**Mermaid Preview** is live. The Orbit rollout starts with two apps on **Monday January 4, 2027**, followed by one release each Monday through February 8.\n\n**CloudOrbit** + **WattsOrbit** Jan 4 → **DataOrbit** Jan 11 → **DropOrbit** Jan 18 → **klight** Jan 25 → **ProxyOrbit** Feb 1 → **BastionOrbit** Feb 8.\n\nAll free, all native, all open source.",
       "collapsed": false,
       "action": {
         "label": "See the roadmap",
