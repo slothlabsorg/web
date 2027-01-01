@@ -33,7 +33,7 @@ export const slothLabsContent = {
         cta: 'Learn more →',
         live: false,
         accent: '#00D4FF',
-        comingSoonDate: 'December 28, 2026',
+        comingSoonDate: 'January 4, 2027',
         previewImage: '/images/cloudorbit-badge.png',
         iconSrc: '/images/cloudorbit-icon.png',
       },

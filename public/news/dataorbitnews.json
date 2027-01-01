@@ -9,7 +9,7 @@
       "badge": "NEW",
       "badgeTone": "primary",
       "title": "DataOrbit launches Monday January 11, 2027",
-      "body": "The native DynamoDB GUI for macOS now ships **Monday January 11** — third slot on the weekly Monday Orbit rollout.\n\n- Live DynamoDB Streams\n- Cross-table joins (inner / left / left-anti / right / right-anti)\n- Full query history\n- No Electron, no JVM warm-up — pure Rust + Tauri\n\nFree forever. MIT licensed.",
+      "body": "The native DynamoDB GUI for macOS now ships **Monday January 11** — one week after CloudOrbit and WattsOrbit.\n\n- Live DynamoDB Streams\n- Cross-table joins (inner / left / left-anti / right / right-anti)\n- Full query history\n- No Electron, no JVM warm-up — pure Rust + Tauri\n\nFree forever. MIT licensed.",
       "action": { "label": "Subscribe for updates", "url": "https://slothlabs.org/dataorbit" },
       "targetApps": ["dataorbit"]
     },

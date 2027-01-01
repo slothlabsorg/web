@@ -9,7 +9,7 @@
       "badge": "NEW",
       "badgeTone": "primary",
       "title": "ProxyOrbit launches Monday February 1, 2027",
-      "body": "ProxyOrbit goes public on **Monday February 1, 2027** — slot six on the weekly Monday train, after klight.\n\n- Capture HTTP/HTTPS from any Mac app\n- Filter by method, status, host, path\n- Real-time request log with body inspection\n- Native Rust + Hyper + Tokio — under 30 MB at idle\n\nNo subscription, no $50 license. MIT.",
+      "body": "ProxyOrbit goes public on **Monday February 1, 2027** — one week after klight.\n\n- Capture HTTP/HTTPS from any Mac app\n- Filter by method, status, host, path\n- Real-time request log with body inspection\n- Native Rust + Hyper + Tokio — under 30 MB at idle\n\nNo subscription, no $50 license. MIT.",
       "action": { "label": "Subscribe for updates", "url": "https://slothlabs.org/proxyorbit" },
       "targetApps": ["proxyorbit"]
     }

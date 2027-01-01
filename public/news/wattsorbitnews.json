@@ -9,7 +9,7 @@
       "badge": "LAUNCH",
       "badgeTone": "primary",
       "title": "WattsOrbit ships publicly Monday January 4, 2027",
-      "body": "WattsOrbit goes public on **Monday January 4** — one week after CloudOrbit, on our weekly Monday release train.\n\n- Real-time watts in / watts out\n- Per-USB-device wattage breakdown\n- Battery cycles, temperature, and capacity\n- Smart notifications (weak charger, low battery, 80% charge limit)\n\nFree and open source. MIT.",
+      "body": "WattsOrbit goes public on **Monday January 4**, alongside CloudOrbit.\n\n- Real-time watts in / watts out\n- Per-USB-device wattage breakdown\n- Battery cycles, temperature, and capacity\n- Smart notifications (weak charger, low battery, 80% charge limit)\n\nFree and open source. MIT.",
       "action": { "label": "Subscribe for updates", "url": "https://slothlabs.org/wattsorbit" },
       "targetApps": ["wattsorbit"]
     },
